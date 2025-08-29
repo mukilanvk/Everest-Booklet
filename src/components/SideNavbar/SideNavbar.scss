@@ -1,0 +1,48 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e0e0e0;
+
+  .sidebar-logo {
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      max-width: 140px;
+    }
+  }
+
+  .sidebar-menu {
+    flex: 1;
+    padding: 0;
+    margin-top: 20px;
+
+
+    .sidebar-item {
+      color: #333;
+      font-size: 14px;
+
+      .sidebar-icon {
+        color: #333;
+        min-width: 40px;
+      }
+
+      &.logout {
+        color: #009dff;
+
+        .sidebar-icon {
+          color: #009dff;
+        }
+      }
+
+      &:hover {
+        background-color: #f0f4ff !important;
+      }
+    }
+  }
+}

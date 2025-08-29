@@ -1,0 +1,42 @@
+.layout {
+  height: 100vh;
+  display: flex;
+}
+
+/* Sidebar fixed width */
+.layout-sidebar {
+  width: 250px;               /* adjust to your design */
+  background-color: #f5f5f5;
+  height: 100vh;
+  flex-shrink: 0;             /* prevent shrinking */
+  border-right: 1px solid #e0e0e0;
+  position: fixed;            /* make it fixed */
+  top: 0;
+  left: 0;
+          /* scroll if menu grows */
+}
+
+/* Main section pushed right */
+.layout-main {
+  margin-left: 250px;         /* same as sidebar width */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #fafafa;
+}
+
+/* Navbar + content inside main */
+.layout-content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+
+  /* Hide scrollbar but keep scroll working */
+  scrollbar-width: none;       /* Firefox */
+  -ms-overflow-style: none;    /* IE/Edge */
+}
+
+.layout-content::-webkit-scrollbar {
+  display: none;              /* Chrome, Safari, Opera */
+}
